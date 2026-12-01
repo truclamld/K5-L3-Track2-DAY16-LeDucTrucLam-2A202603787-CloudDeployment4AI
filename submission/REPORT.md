@@ -2,17 +2,25 @@
 
 ## Lượt chạy
 
-| Trường | Giá trị |
-| --- | --- |
-| Họ tên và MSSV | |
-| Cloud và cách triển khai | |
-| Tên lab và Region | |
-| Release, provider và model | |
-| Image digest | |
+| Trường                     | Giá trị                                                                 |
+|----------------------------|-------------------------------------------------------------------------|
+| Họ tên và MSSV             | Lê Đức Trúc Lâm - 2A202603787                                           |
+| Cloud và cách triển khai   | AWS - Triển khai qua AWS CLI                                            |
+| Tên lab và Region          | day16-nhom07-cli                                                        |
+| Release, provider và model | V1 - OpenRouter - openai/gpt-4.1-mini                                   |
+| Image digest               | sha256:0b4d25aec5be2644994e716f5b58340b5544076f4747eb770a07582c79325413 |
 
 ## Deploy và kiểm chứng API
 
 Dán dòng xác nhận deploy và kết quả `DAY16_SMOKE` từ lượt chạy cloud.
+
+```bash
+Successfully created/updated stack - day16-nhom07-cli
+Deployed v1 (sha256:0b4d25aec5be2644994e716f5b58340b5544076f4747eb770a07582c79325413).
+```
+
+Trạng thái trên ECS:
+![ecs_running.png](../screenshots/ecs_running.png)
 
 ## Đối chiếu log
 
